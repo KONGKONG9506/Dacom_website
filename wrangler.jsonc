@@ -1,0 +1,10 @@
+{
+  // Cloudflare 배포 설정: 이 폴더의 파일을 그대로 사이트로 올린다
+  "name": "dacom-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

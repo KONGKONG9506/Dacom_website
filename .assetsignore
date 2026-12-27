@@ -1,0 +1,8 @@
+# 사이트에 올리지 않을 파일
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+node_modules
+.wrangler
