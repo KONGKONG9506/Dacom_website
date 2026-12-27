@@ -2,6 +2,13 @@
   // Cloudflare 배포 설정: 이 폴더의 파일을 그대로 사이트로 올린다
   "name": "dacom-website",
   "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  // 사이트 주소. www를 붙여 들어와도 같은 사이트가 열린다
+  "routes": [
+    { "pattern": "dacom-ict.com", "custom_domain": true },
+    { "pattern": "www.dacom-ict.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page",
